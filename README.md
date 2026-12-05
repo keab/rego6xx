@@ -67,10 +67,14 @@ Sensors availible
  alarm - On/off in alarm state
 
  heatpower - On/off additional heat
+ 
+ addheatperc - How many percent of the maximum allowed additional power is currently used
+ 
+ addheatmax - How many percent of the installed heater power is allowed to use (Menu 5.2 setting)
 
 Installation and requirements
 =============================
-* Python 2.7
+* Python 3
 * pip install pyserial
 
 Other modules used: datetime, time, logging, argparse
