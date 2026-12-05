@@ -137,7 +137,8 @@ class Rego:
         "P2": b"\x02\x04",
         "VXV": b"\x02\x05",
         "alarm": b"\x02\x06",
-        "addheatperc": b"\x00\x6c", #percentage * 10
+        "heatpower": b"\x00\x6c",
+        "addheatperc": b"\x00\x6c", #percentage * 10. The same register as provious line
         "addheatmax": b"\x00\x6b",  #The setting in service menu 5.2:how much of the full power shall be used 4=3/3, 2=2/3, 1=1/3
     }
 
